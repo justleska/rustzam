@@ -1,0 +1,14 @@
+[package]
+name = "rustzam"
+version = "0.1.0"
+edition = "2021"
+description = "Rustzam — local audio-fingerprint music recognition"
+
+[[bin]]
+name = "rustzam"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.31"
+cpal = "0.15"
+rfd = "0.15"
