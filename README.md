@@ -80,18 +80,6 @@ You can also build and run the application on your current host with:
 cargo run --release
 ```
 
-## Publish the executable on GitHub Releases
-
-You can upload an executable built on your own PC. You do **not** have to compile it on GitHub or commit the `.exe` to the repository.
-
-1. Build the Windows x64 executable using the commands above.
-2. Open the repository on GitHub and select **Releases**.
-3. Select **Draft a new release**, choose a version tag such as `v0.1.0`, and add release notes.
-4. Attach `Rustzam-Windows-x64.exe` (or rename `rustzam.exe` to that filename) under the release assets.
-5. Publish the release.
-
-The GitHub Actions workflow in `.github/workflows/release.yml` can also build and publish the same single Windows x64 `.exe` automatically when you push a version tag (`v*`). It runs the tests, builds the executable, and attaches it to the GitHub Release. You can use this workflow instead of uploading a local build manually.
-
 ## Supported audio
 
 - The song-library scanner reads `.wav` files from `songs/`.
